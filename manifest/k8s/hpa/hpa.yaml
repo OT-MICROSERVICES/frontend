@@ -3,7 +3,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: demo-1-qa-qa
-  namespace: anuj-temp-erc-ns-1
+  namespace: dev
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
